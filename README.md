@@ -34,18 +34,13 @@ VELORA/
 
 ## Run Locally
 
-No package installation or build step is required.
+No installation or build step is required.
 
-1. Open a terminal in the project directory.
-2. Start a local static server:
+1. Clone or download the repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
 
-   ```bash
-   python -m http.server 8000
-   ```
-
-3. Visit [http://localhost:8000](http://localhost:8000).
-
-Alternatively, open `index.html` directly in a browser.
+For a local development server, you can use VS Code Live Server or any static file server.
 
 ## Demo Limitations
 
